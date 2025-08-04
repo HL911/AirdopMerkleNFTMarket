@@ -1,0 +1,14 @@
+{
+  "name": "airdrop-merkle-nft-market",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "merkletreejs": "^0.5.2",
+    "viem": "^2.0.0",
+    "dotenv": "^16.0.0"
+  }
+}

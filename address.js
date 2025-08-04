@@ -1,0 +1,14 @@
+// 合约地址配置
+export const CONTRACT_ADDRESSES = {
+    // PermitNFTMarket合约地址
+    NFT_MARKET: '0xFf53659adfE0cA8d98b48D48B17a0822d5fB803f',
+
+    // MyERC721合约地址
+    MY_ERC721: '0x3135e708310121e5ed78f0d4d8881ee8abe104c8',
+
+    // PermitERC20合约地址
+    PERMIT_ERC20: '0x499255FBf73AD93ba0ECaeAED0c5D7066E338781',
+
+    // MulticallHelper合约地址
+    MULTICALL_HELPER: '0xfD9d0a28afDD85DA7D6422a76B2FADf9Aa370BFd',
+  } 
